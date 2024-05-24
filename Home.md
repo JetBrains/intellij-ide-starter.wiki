@@ -8,3 +8,5 @@ Welcome to the IntelliJ Starter wiki!
 * [Metrics](https://github.com/JetBrains/intellij-ide-starter/tree/master/intellij.tools.ide.metrics.collector.starter)
 
 # Migration Guide
+
+See migration guides [here](https://github.com/JetBrains/intellij-ide-starter/wiki/Migration-Guides)
